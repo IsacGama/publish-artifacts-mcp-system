@@ -1,6 +1,7 @@
 {
   "name": "publish-artifacts-mcp",
   "version": "0.1.0",
+  "license": "MIT",
   "description": "Safe HTML artifact publishing system, API-key controlled, exposed over MCP (stdio + Streamable HTTP)",
   "type": "module",
   "engines": {

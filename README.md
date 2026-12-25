@@ -116,3 +116,7 @@ npm test        # unit + MCP in-memory + HTTP host-isolation integration
 > The only `npm audit` findings are in the dev-only `vitest`/`vite`/`esbuild`
 > chain (not shipped to production). Left unpinned to avoid a breaking vitest v4
 > bump; revisit when upgrading the test tooling.
+
+## License
+
+[MIT](LICENSE)
